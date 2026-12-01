@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Student résumé of Lea Mae Magno">
+  <title>Lea Mae Magno | Student Résumé</title>
+
+  <style>
+    :root {
+      --background: #edf5f0;
+      --paper: #ffffff;
+      --text: #23372e;
+      --muted: #53665c;
+      --accent: #216447;
+      --border: #d6e5dc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .resume {
+      width: 100%;
+      max-width: 850px;
+      margin: auto;
+      padding: 48px;
+      background: var(--paper);
+      border-top: 8px solid var(--accent);
+      border-radius: 12px;
+      box-shadow: 0 10px 35px rgb(20 50 35 / 8%);
+    }
+
+    header {
+      padding-bottom: 24px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--accent);
+      font-size: clamp(30px, 6vw, 44px);
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin: 10px 0;
+      font-size: 19px;
+      font-weight: bold;
+    }
+
+    .contact {
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 4px;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #b87716;
+      outline-offset: 5px;
+    }
+
+    section {
+      margin-top: 28px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      padding-bottom: 7px;
+      border-bottom: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 21px;
+    }
+
+    h3 {
+      margin: 16px 0 4px;
+      font-size: 18px;
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 8px 0;
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 5px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 24px;
+    }
+
+    .project + .project {
+      margin-top: 22px;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 7px;
+      background: var(--accent);
+      color: white;
+      font: inherit;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #174b34;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 10px;
+      }
+
+      .resume {
+        padding: 28px 22px;
+      }
+
+      .skills {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @page {
+      size: A4;
+      margin: 15mm;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: white;
+        color: black;
+        font-size: 11pt;
+      }
+
+      .resume {
+        max-width: none;
+        padding: 0;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      h1 {
+        font-size: 28pt;
+      }
+
+      h2 {
+        font-size: 14pt;
+      }
+
+      h3 {
+        font-size: 12pt;
+      }
+
+      section {
+        margin-top: 18px;
+      }
+
+      h2,
+      h3 {
+        break-after: avoid;
+      }
+
+      .project {
+        break-inside: avoid;
+      }
+
+      .actions {
+        display: none;
+      }
+
+      a {
+        color: black;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="resume">
+    <header>
+      <h1>Lea Mae P. Magno</h1>
+      <p class="subtitle">Computer Science Student</p>
+
+      <p class="contact">
+        <a href="https://github.com/magnoleamae653-design">
+          github.com/magnoleamae653-design
+        </a>
+      </p>
+
+      <!-- Add a professional email here if you want it public. -->
+    </header>
+
+    <section aria-labelledby="objective">
+      <h2 id="objective">Career Objective</h2>
+      <p>
+        To gain practical experience in programming and web
+        development, improve my problem-solving skills, and
+        contribute to useful software projects while
+        continuing my studies.
+      </p>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <h3>Catanduanes State University</h3>
+      <p>Computer Science</p>
+
+      <!-- Add your confirmed year level and study dates here. -->
+    </section>
+
+    <section aria-labelledby="technical-skills">
+      <h2 id="technical-skills">Technical Skills</h2>
+
+      <!-- Keep only the skills you can explain or demonstrate. -->
+      <ul class="skills">
+        <li>C and C++ fundamentals</li>
+        <li>HTML and CSS</li>
+        <li>Basic JavaScript</li>
+        <li>Basic data structures</li>
+        <li>Object-oriented programming concepts</li>
+        <li>GitHub repository management</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Student Projects</h2>
+
+      <article class="project">
+        <h3>Student Portfolio Website</h3>
+        <p class="muted">HTML, CSS, JavaScript</p>
+        <p>
+          A responsive personal website presenting my profile,
+          skills, and student projects.
+        </p>
+        <p>
+          <a href="https://github.com/magnoleamae653-design/Lea-Mae-Magno">
+            View portfolio repository
+          </a>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>Dino Dash — Group Project</h3>
+        <p class="muted">Java, Swing, OOP</p>
+        <p>
+          A desktop runner game featuring jumping, dash,
+          collision detection, collectible items, and scoring.
+          The project demonstrates object-oriented programming.
+        </p>
+
+        <!-- Add your actual individual contribution here. -->
+      </article>
+    </section>
+
+    <section aria-labelledby="learning-goals">
+      <h2 id="learning-goals">Learning Goals</h2>
+      <ul>
+        <li>Build confidence in writing and debugging programs.</li>
+        <li>Create accessible and responsive websites.</li>
+        <li>Improve software design and teamwork through projects.</li>
+      </ul>
+    </section>
+
+    <!--
+      Add certificates, awards, or experience only when verified.
+      Avoid putting your student ID or home address on a public résumé.
+    -->
+
+    <div class="actions">
+      <button type="button" id="print-resume">
+        Print / Save as PDF
+      </button>
+
+      <a href="index.html">Back to Portfolio</a>
+    </div>
+  </main>
+
+  <script>
+    document
+      .getElementById("print-resume")
+      .addEventListener("click", function () {
+        window.print();
+      });
+  </script>
+</body>
+</html>
